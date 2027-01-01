@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WorldBite — اكتشف وصفات شهية من جميع أنحاء العالم.">
+  <meta name="theme-color" content="#101827">
+  <title>WorldBite | موسوعة الوصفات العالمية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#"><span class="chef">♟</span><span class="brand-name">World<span>Bite</span><small>Taste the World</small></span></a>
+  <nav class="desktop-nav">
+    <a href="#home" data-en="Home" data-ar="الرئيسية">الرئيسية</a>
+    <a href="#discover" data-en="Recipes" data-ar="الوصفات">الوصفات</a>
+    <a href="#categories" data-en="Categories" data-ar="التصنيفات">التصنيفات</a>
+    <a href="#about" data-en="About" data-ar="حول الموقع">حول الموقع</a>
+  </nav>
+  <div class="header-actions">
+    <button class="language-button" id="languageToggle" type="button">English</button>
+    <a class="contact-link" href="mailto:hello@worldbite.example" data-en="Contact us" data-ar="اتصل بنا">اتصل بنا</a>
+  </div>
+</header>
+<main id="home">
+  <section class="hero">
+    <img class="hero-photo" src="assets/hero-pasta.jpg" alt="طبق معكرونة بالطماطم والريحان">
+    <div class="hero-shade"></div>
+    <div class="hero-copy">
+      <h1 data-en="The World Recipe Encyclopedia" data-ar="موسوعة الوصفات العالمية"><span>موسوعة</span> الوصفات العالمية</h1>
+      <p class="hero-sub" data-en="Discover recipes from every corner of the world" data-ar="اكتشف آلاف الوصفات من مختلف دول العالم">اكتشف آلاف الوصفات من مختلف دول العالم</p>
+      <p class="hero-points" data-en="Easy recipes　|　Delicious ideas　|　Flavours for everyone" data-ar="وصفات سهلة　 |　 وصفات لذيذة　 |　 لجميع الأذواق">وصفات سهلة　 |　 وصفات لذيذة　 |　 لجميع الأذواق</p>
+      <label class="search-box"><input id="searchInput" type="search" placeholder="ابحث عن وصفة لذيذة..." aria-label="ابحث عن وصفة"><button type="button" onclick="document.getElementById('discover').scrollIntoView({behavior:'smooth'})">بحث</button></label>
+    </div>
+  </section>
+  <section class="category-strip" id="categories">
+    <div class="category-list" id="categoryList">
+      <button class="category-chip active" data-category="All"><b>🌍</b><span data-en="All recipes" data-ar="جميع الوصفات">جميع الوصفات</span></button>
+      <button class="category-chip" data-category="Vegetarian"><b>🥗</b><span data-en="Vegetarian" data-ar="أطباق نباتية">أطباق نباتية</span></button>
+      <button class="category-chip" data-category="Main"><b>🍖</b><span data-en="Main dishes" data-ar="أطباق رئيسية">أطباق رئيسية</span></button>
+      <button class="category-chip" data-category="Main"><b>🍕</b><span data-en="Quick meals" data-ar="وجبات سريعة">وجبات سريعة</span></button>
+      <button class="category-chip" data-category="Main"><b>🍲</b><span data-en="Soups" data-ar="الشوربات">الشوربات</span></button>
+      <button class="category-chip" data-category="Vegetarian"><b>🍤</b><span data-en="Seafood" data-ar="مأكولات بحرية">مأكولات بحرية</span></button>
+      <button class="category-chip" data-category="Breakfast"><b>🥤</b><span data-en="Drinks" data-ar="مشروبات">مشروبات</span></button>
+      <button class="category-chip" data-category="Dessert"><b>🧁</b><span data-en="Desserts" data-ar="الحلويات">الحلويات</span></button>
+    </div>
+  </section>
+  <section class="content-layout" id="discover">
+    <aside class="sidebar">
+      <h2 data-en="Recipe categories" data-ar="تصنيفات الوصفات">تصنيفات الوصفات</h2>
+      <a href="#" data-en="Italian cuisine" data-ar="المطبخ الإيطالي">المطبخ الإيطالي <span>🍕</span></a>
+      <a href="#" data-en="Arab cuisine" data-ar="المطبخ العربي">المطبخ العربي <span>🍛</span></a>
+      <a href="#" data-en="Asian cuisine" data-ar="المطبخ الآسيوي">المطبخ الآسيوي <span>🍜</span></a>
+      <a href="#" data-en="American cuisine" data-ar="المطبخ الأمريكي">المطبخ الأمريكي <span>🍔</span></a>
+      <a href="#" data-en="French cuisine" data-ar="المطبخ الفرنسي">المطبخ الفرنسي <span>🥐</span></a>
+      <a href="#categories" data-en="More categories..." data-ar="المزيد من التصنيفات...">المزيد من التصنيفات... <span>›</span></a>
+      <div class="mini-newsletter">
+        <h3 data-en="Stay inspired" data-ar="ابقَ على اطلاع">ابقَ على اطلاع</h3>
+        <p data-en="Discover new recipes and kitchen ideas." data-ar="اكتشف وصفات وأفكاراً جديدة.">اكتشف وصفات وأفكاراً جديدة.</p>
+        <a href="mailto:hello@worldbite.example" data-en="Get in touch" data-ar="تواصل معنا">تواصل معنا</a>
+      </div>
+    </aside>
+    <div class="recipes-main">
+      <div class="section-heading"><h2 data-en="🔥 Latest recipes" data-ar="🔥 أحدث الوصفات">🔥 أحدث الوصفات</h2><span data-en="Fresh ideas for your table" data-ar="أفكار شهية لمائدتك">أفكار شهية لمائدتك</span></div>
+      <div class="recipe-grid" id="recipeGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>لم نعثر على وصفات مطابقة.</p>
+      <div class="world-banner">
+        <img src="assets/world-banner.jpg" alt="معالم من حول العالم">
+        <div><h2 data-en="A culinary journey around the world" data-ar="رحلة طهي حول العالم">رحلة طهي حول العالم</h2><p data-en="Recipes inspired by cultures everywhere" data-ar="مع وصفات من كل بلد وثقافة">مع وصفات من كل بلد وثقافة</p></div>
+        <a href="#categories" data-en="Start exploring" data-ar="ابدأ الاستكشاف">ابدأ الاستكشاف</a>
+      </div>
+    </div>
+  </section>
+  <section class="about-section" id="about"><h2 data-en="Taste the World with WorldBite" data-ar="تذوّق العالم مع WorldBite">تذوّق العالم مع WorldBite</h2><p data-en="A growing collection of recipes and food traditions from kitchens around the globe." data-ar="موسوعة متنامية تجمع الوصفات وتقاليد الطعام من مطابخ العالم.">موسوعة متنامية تجمع الوصفات وتقاليد الطعام من مطابخ العالم.</p></section>
+</main>
+<footer class="site-footer"><a class="brand" href="#"><span class="brand-name">World<span>Bite</span></span></a><span>© 2027 WorldBite</span><div><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a><a href="mailto:hello@worldbite.example">اتصل بنا</a></div></footer>
+<div class="modal-backdrop" id="recipeModal" hidden><article class="recipe-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="إغلاق">×</button><img id="modalImage" class="modal-image" alt=""><div class="modal-content"><p class="eyebrow" id="modalMeta"></p><h2 id="modalTitle"></h2><p id="modalDescription"></p><div class="recipe-facts" id="modalFacts"></div><div class="recipe-columns"><section><h3>المكونات</h3><ul id="modalIngredients"></ul></section><section><h3>طريقة التحضير</h3><ol id="modalSteps"></ol></section></div></div></article></div>
+<script src="app.js"></script>
+</body></html>
